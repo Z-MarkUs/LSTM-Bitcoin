@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-lstm = ["torch>=2.2,<3"]
+lstm = ["torch>=2.15,<3"]
 notebook = [
   "ipykernel>=6.29,<8",
   "nbclient>=0.10,<1",
